@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Virtual</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">📚 Biblioteca Virtual</h1>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#prestamos">Préstamos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección de inicio -->
+    <section id="inicio" class="hero">
+        <h2>Bienvenido a la Biblioteca</h2>
+        <p>Gestiona libros, usuarios y préstamos de manera sencilla e interactiva.</p>
+        <button id="btn-explorar">Explorar Catálogo</button>
+    </section>
+
+    <!-- Catálogo de libros -->
+    <section id="catalogo" class="catalogo">
+        <h2>Catálogo de Libros</h2>
+        <input type="text" id="search" placeholder="Buscar libro...">
+        <div class="libros-container" id="libros-container">
+            <!-- Libros cargados dinámicamente -->
+        </div>
+    </section>
+
+    <!-- Sección préstamos -->
+    <section id="prestamos" class="prestamos">
+        <h2>Gestión de Préstamos</h2>
+        <form id="prestamo-form">
+            <input type="text" placeholder="Nombre del usuario" required>
+            <input type="text" placeholder="Título del libro" required>
+            <button type="submit">Registrar Préstamo</button>
+        </form>
+        <ul id="lista-prestamos"></ul>
+    </section>
+
+    <!-- Contacto -->
+    <footer id="contacto">
+        <p>📍 Biblioteca Virtual - Contacto: biblioteca@ejemplo.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f6fa;
+    color: #2f3640;
+}
+
+/* Navbar */
+header {
+    background: #273c75;
+    color: white;
+    padding: 10px 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #fbc531;
+}
+
+/* Sección Hero */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to right, #0097e6, #8c7ae6);
+    color: white;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #fbc531;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #e1a900;
+}
+
+/* Catálogo */
+.catalogo {
+    padding: 40px;
+    text-align: center;
+}
+
+#search {
+    padding: 10px;
+    width: 50%;
+    margin: 20px auto;
+    display: block;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.libros-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.libro {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.libro:hover {
+    transform: scale(1.05);
+}
+
+/* Préstamos */
+.prestamos {
+    padding: 40px;
+    background: #dcdde1;
+}
+
+#prestamo-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#prestamo-form input, #prestamo-form button {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+#prestamo-form button {
+    background: #44bd32;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#prestamo-form button:hover {
+    background: #2f9e22;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #273c75;
+    color: white;
+}
